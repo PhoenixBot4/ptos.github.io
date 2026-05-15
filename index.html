@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix Bot | Terms of Service</title>
+    <style>
+        /* Elite Level Pink Theme CSS Variables */
+        :root {
+            --bg-color: #1a0512;
+            --secondary-bg: #2d0b1f;
+            --accent-bg: #471431;
+            --text-primary: #ffffff;
+            --text-secondary: #ffb3d9;
+            --neon-pink: #ff1493;
+            --soft-pink: #ff69b4;
+            --border-radius: 12px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+            overflow-x: hidden; 
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative; 
+            z-index: 10;
+        }
+
+        /* Guardian Section */
+        .guardian-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding-top: 50px;
+            position: relative;
+            z-index: 20;
+        }
+
+        .guardian-photo-wrapper {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            overflow: hidden; 
+            border: 4px solid var(--soft-pink);
+            box-shadow: 0 0 40px rgba(255, 105, 180, 0.5);
+            transition: transform 0.3s ease;
+            background-color: var(--accent-bg); 
+        }
+
+        .guardian-photo-wrapper:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 60px rgba(255, 105, 180, 0.8);
+        }
+
+        .guardian-photo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            object-position: center top; 
+        }
+
+        .guardian-text {
+            margin-top: 15px;
+            font-size: 1.1rem;
+            color: var(--soft-pink);
+            font-weight: bold;
+            letter-spacing: 1px;
+            background-color: rgba(26, 5, 18, 0.8); 
+            padding: 5px 15px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 105, 180, 0.3);
+        }
+
+        /* Top Header - Terms of Service */
+        .page-header {
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 10px;
+            position: relative;
+            background-image: url('https://cdn.discordapp.com/attachments/1502993084823113750/1504928650615586917/oto-to-anime-68fe625d6cfdf09a81be6e03.png?ex=6a08c586&is=6a077406&hm=b1dd9b599016cfe1070be609017a32bd2322493074046685800a07a68656a335&'); 
+            background-size: cover;
+            background-position: center;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--neon-pink);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .page-header h1 {
+            font-size: 4rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 0;
+            background: linear-gradient(135deg, #ffffff, var(--neon-pink), var(--soft-pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 30px rgba(255, 20, 147, 0.6);
+        }
+
+        /* Badi Phoenix Photo */
+        .phoenix-hero-section {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .phoenix-hero-section img {
+            max-width: 100%;
+            height: auto;
+            max-height: 400px;
+            border-radius: var(--border-radius);
+            border: 2px solid var(--neon-pink);
+            box-shadow: 0 15px 50px rgba(255, 20, 147, 0.4);
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .phoenix-hero-section img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 60px rgba(255, 20, 147, 0.6);
+        }
+
+        /* Main Content */
+        .content-section {
+            background-color: var(--secondary-bg);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+            margin-bottom: 60px;
+            border: 1px solid rgba(255, 20, 147, 0.1);
+        }
+
+        .content-section p, .content-section ul {
+            color: var(--text-secondary);
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: var(--neon-pink);
+            border-bottom: 2px solid rgba(255, 20, 147, 0.2);
+            padding-bottom: 10px;
+            margin-top: 50px;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        ul li::before {
+            content: '>';
+            position: absolute;
+            left: 0;
+            color: var(--soft-pink);
+            font-weight: bold;
+        }
+
+        /* Udne wale Particles */
+        .background-particles {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 1; pointer-events: none; 
+        }
+
+        .particle {
+            position: absolute;
+            background-size: cover;
+            border-radius: 50%;
+            opacity: 0.2; 
+            filter: blur(1px);
+            animation: driftUp 15s linear infinite;
+            background-color: rgba(255, 20, 147, 0.3);
+        }
+
+        .p1 { left: 5%; width: 50px; height: 50px; background-image: url('https://cdn.discordapp.com/attachments/1502993084823113750/1504916084921340094/photo-to-anime-68fe56e26cfdf09a81be59f4.png?ex=6a08b9d2&is=6a076852&hm=57b7981809b3b835dbdf4d032aef161e4359d0bb6018c325e71a8776f5be131d&'); animation-duration: 20s; }
+        .p2 { left: 25%; width: 70px; height: 70px; background-image: url('https://cdn.discordapp.com/attachments/1502993084823113750/1504916943860269146/WhatsApp_Image_2025-10-18_at_03.17.23_eab4bf67.jpg?ex=6a08ba9f&is=6a07691f&hm=6285f78adc5fa1629177b57221973a48370624cde53a24e36281f539873851ef&'); animation-delay: 2s; animation-duration: 18s; }
+        .p3 { left: 45%; width: 40px; height: 40px; background-image: url('https://cdn.discordapp.com/attachments/1502993084823113750/1504916085953265674/photo-to-anime-68fe625d6cfdf09a81be6e03.png?ex=6a08b9d2&is=6a076852&hm=7bd1b7332220664998f7b999c6918bed38e0cb9998fc3736e144f5d18692a39a&'); animation-delay: 5s; animation-duration: 22s; }
+        .p4 { left: 65%; width: 60px; height: 60px; background-image: url('https://cdn.discordapp.com/attachments/1502993084823113750/1504916104198492260/photo-to-anime-68fe57876cfdf09a81be5a74.png?ex=6a08b9d7&is=6a076857&hm=d773cd10cf78a853b63fc55e17026fe77cdf631cafa545349a4c3ef0ed5a81c5&'); animation-delay: 8s; animation-duration: 15s; }
+        .p5 { left: 85%; width: 80px; height: 80px; background-image: url('https://cdn.discordapp.com/attachments/1502993084823113750/1504927056260108439/facewow_2025-10-26_09-07-28.jpg?ex=6a08c40a&is=6a07728a&hm=644d799b2fe754e32cd29685d4a9ab5e590d545550c0479f99279c7aff2fe7e2&'); animation-delay: 1s; animation-duration: 25s; }
+
+        @keyframes driftUp {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.2; }
+            90% { opacity: 0.2; }
+            100% { transform: translateY(-20vh) rotate(360deg); opacity: 0; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #ffb3d9;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            z-index: 10;
+        }
+        
+        footer a { color: var(--soft-pink); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <div class="background-particles">
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+    </div>
+
+    <div class="container">
+        
+        <div class="guardian-container">
+            <div class="guardian-photo-wrapper">
+                <img src="https://cdn.discordapp.com/attachments/1502993084823113750/1504913940574896279/photo-to-anime-68fe68c36cfdf09a81be7851.png?ex=6a08b7d3&is=6a076653&hm=b9884c3444404e03f2252af37f3726866ed49dd644d9e3d21ad06819e94159fc&" alt="Phoenix Guardian">
+            </div>
+            <span class="guardian-text">The Guardian of the Phoenix</span>
+        </div>
+
+        <header class="page-header">
+            <h1>Terms of Service</h1>
+        </header>
+
+        <div class="phoenix-hero-section">
+            <img src="https://cdn.discordapp.com/attachments/1502993084823113750/1504916084921340094/photo-to-anime-68fe56e26cfdf09a81be59f4.png?ex=6a08b9d2&is=6a076852&hm=57b7981809b3b835dbdf4d032aef161e4359d0bb6018c325e71a8776f5be131d&" alt="Phoenix Bot Avatar">
+        </div>
+
+        <main class="content-section">
+            <p><strong>Effective Date:</strong> May 15, 2026<br>
+               <strong>Last Updated:</strong> May 15, 2026</p>
+            
+            <h2>1. Acceptance of Terms</h2>
+            <p>By inviting <strong>Phoenix</strong> ("the Bot") to your Discord server or by interacting with any of its features, you ("the User" or "the Server Owner") agree to be bound by these Terms of Service. If you do not agree with any part of these terms, you must immediately remove the Bot from your server and cease all interactions.</p>
+
+            <h2>2. Description of Service</h2>
+            <p>Phoenix is a specialized Discord utility designed to provide automated <strong>Temporary Voice Channel (VC)</strong> management. The primary service includes:</p>
+            <ul>
+                <li>Automated creation of dynamic voice channels upon a user joining a designated "Generator" channel.</li>
+                <li>Granting temporary management permissions to the channel creator.</li>
+                <li>Automated deletion and cleanup of channels once they become vacant.</li>
+            </ul>
+
+            <h2>3. User Conduct and Responsibilities</h2>
+            <p>Users are granted the privilege to create and manage temporary spaces through Phoenix. However, the following rules apply:</p>
+            <ul>
+                <li><strong>Compliance with Discord ToS:</strong> All activity within the temporary channels must strictly adhere to Discord’s own Terms of Service and Community Guidelines.</li>
+                <li><strong>Illegal Activity:</strong> The creation of temporary channels for the purpose of illegal activities, sharing prohibited content, or organizing harmful events is strictly forbidden.</li>
+                <li><strong>Spam and Abuse:</strong> Users must not abuse the automated creation system to "spam" the server with empty channels or attempt to crash the Bot's logic through rapid-fire triggers.</li>
+                <li><strong>Respectful Management:</strong> Channel "Owners" (users who triggered the creation) are responsible for the moderation of their own temporary space. Abuse of permissions may result in the Bot being restricted from your server.</li>
+            </ul>
+
+            <h2>4. Automation and Deletion Policy</h2>
+            <p>Phoenix operates on an ephemeral logic to keep servers organized.</p>
+            <ul>
+                <li><strong>Automated Cleanup:</strong> To ensure server health, Phoenix will automatically delete a temporary voice channel as soon as it is empty. No Da-ta or logs of the voice conversation are stored by the Bot after deletion.</li>
+                <li><strong>No Guarantee of Da-ta:</strong> Since these channels are "Temporary," any settings, nicknames, or permissions applied to a specific room will be permanently wiped once the last user leaves. Phoenix is not responsible for any "Da-ta loss" regarding temporary channel configurations.</li>
+            </ul>
+
+            <h2>5. Limitation of Liability</h2>
+            <ul>
+                <li><strong>Third-Party Conduct:</strong> The developer of Phoenix is <strong>not responsible</strong> for the behavior of users within the temporary voice channels. We provide the infrastructure; the moderation of the content shared within those channels is the responsibility of the Server Owner and Discord’s safety team.</li>
+                <li><strong>Service Interruptions:</strong> While we strive for 100% uptime, Phoenix is provided "as is." We are not liable for any downtime, API delays from Discord's side, or failures in channel creation/deletion.</li>
+                <li><strong>Indirect Damages:</strong> In no event shall Phoenix or its developer be liable for any indirect, incidental, or consequential damages resulting from the Use (यूज़) or inability to Use (यूज़) the Bot.</li>
+            </ul>
+
+            <h2>6. Server Owner Obligations</h2>
+            <p>By adding Phoenix to a server, the Server Owner agrees to:</p>
+            <ul>
+                <li>Provide the necessary permissions (Manage Channels, Move Members, etc.) for the Bot to function.</li>
+                <li>Take full responsibility for how the Bot is configured within their specific community.</li>
+                <li>Ensure that the Bot’s presence does not violate any local laws or specific community rules.</li>
+            </ul>
+
+            <h2>7. Modification of Service</h2>
+            <p>We reserve the right to modify, suspend, or discontinue any feature of the Bot at any time without prior notice. This is to ensure the Bot evolves with Discord's changing API and security standards.</p>
+
+            <h2>8. Termination</h2>
+            <p>We reserve the right to "Blacklist" or terminate service to any user or server that:</p>
+            <ul>
+                <li>Violates these Terms of Service.</li>
+                <li>Attempts to reverse-engineer, exploit, or "nuke" the Bot's backend.</li>
+                <li>Uses the Bot to facilitate a toxic or harmful environment.</li>
+            </ul>
+
+            <h2>9. Changes to Terms</h2>
+            <p>These Terms of Service may be updated periodically. Continued Use (यूज़) of Phoenix after such changes constitutes acceptance of the new terms. Significant updates will be communicated through our Official Support Server.</p>
+
+            <h2>10. Contact Information</h2>
+            <p>For legal inquiries, support, or bug reporting, users are encouraged to join the <a href="https://discord.gg/nQmaAwtsSR" target="_blank" style="color: var(--soft-pink); text-decoration: none;"><strong>Official Phoenix Support Server</strong></a>.</p>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Phoenix Bot Development Team. All Rights Reserved.</p>
+            <p>Need a website? Contact the Team at <a href="YAHAN_APNE_DISCORD_SERVER_KA_INVITE_LINK_DALO" target="_blank">The Guardian Support Server</a>.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
